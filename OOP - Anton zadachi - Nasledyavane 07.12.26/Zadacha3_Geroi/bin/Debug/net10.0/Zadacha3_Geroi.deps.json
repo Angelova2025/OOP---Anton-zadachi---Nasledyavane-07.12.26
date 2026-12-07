@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Zadacha3_Geroi/1.0.0": {
+        "runtime": {
+          "Zadacha3_Geroi.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Zadacha3_Geroi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

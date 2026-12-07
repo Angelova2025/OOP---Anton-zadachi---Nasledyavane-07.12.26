@@ -1,0 +1,14 @@
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/bin/Debug/net10.0/Zadacha1_Roboti
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/bin/Debug/net10.0/Zadacha1_Roboti.deps.json
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/bin/Debug/net10.0/Zadacha1_Roboti.runtimeconfig.json
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/bin/Debug/net10.0/Zadacha1_Roboti.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/bin/Debug/net10.0/Zadacha1_Roboti.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/Zadacha1_Roboti.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/Zadacha1_Roboti.AssemblyInfoInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/Zadacha1_Roboti.AssemblyInfo.cs
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/Zadacha1_Roboti.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/Zadacha1_Roboti.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/refint/Zadacha1_Roboti.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/Zadacha1_Roboti.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/Zadacha1_Roboti.genruntimeconfig.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha1_Roboti/obj/Debug/net10.0/ref/Zadacha1_Roboti.dll

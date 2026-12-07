@@ -1,0 +1,14 @@
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/bin/Debug/net10.0/Zadacha4_Marsohodi
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/bin/Debug/net10.0/Zadacha4_Marsohodi.deps.json
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/bin/Debug/net10.0/Zadacha4_Marsohodi.runtimeconfig.json
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/bin/Debug/net10.0/Zadacha4_Marsohodi.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/bin/Debug/net10.0/Zadacha4_Marsohodi.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/Zadacha4_Marsohodi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/Zadacha4_Marsohodi.AssemblyInfoInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/Zadacha4_Marsohodi.AssemblyInfo.cs
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/Zadacha4_Marsohodi.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/Zadacha4_Marsohodi.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/refint/Zadacha4_Marsohodi.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/Zadacha4_Marsohodi.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/Zadacha4_Marsohodi.genruntimeconfig.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha4_Marsohodi/obj/Debug/net10.0/ref/Zadacha4_Marsohodi.dll

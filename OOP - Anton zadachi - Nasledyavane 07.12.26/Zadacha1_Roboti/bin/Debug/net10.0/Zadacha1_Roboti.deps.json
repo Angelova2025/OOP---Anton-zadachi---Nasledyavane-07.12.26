@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Zadacha1_Roboti/1.0.0": {
+        "runtime": {
+          "Zadacha1_Roboti.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Zadacha1_Roboti/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/bin/Debug/net10.0/Zadacha3_Geroi
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/bin/Debug/net10.0/Zadacha3_Geroi.deps.json
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/bin/Debug/net10.0/Zadacha3_Geroi.runtimeconfig.json
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/bin/Debug/net10.0/Zadacha3_Geroi.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/bin/Debug/net10.0/Zadacha3_Geroi.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/Zadacha3_Geroi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/Zadacha3_Geroi.AssemblyInfoInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/Zadacha3_Geroi.AssemblyInfo.cs
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/Zadacha3_Geroi.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/Zadacha3_Geroi.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/refint/Zadacha3_Geroi.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/Zadacha3_Geroi.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/Zadacha3_Geroi.genruntimeconfig.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha3_Geroi/obj/Debug/net10.0/ref/Zadacha3_Geroi.dll

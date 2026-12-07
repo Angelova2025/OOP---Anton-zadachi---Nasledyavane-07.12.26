@@ -1,0 +1,14 @@
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/bin/Debug/net10.0/Zadacha2_Bileti
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/bin/Debug/net10.0/Zadacha2_Bileti.deps.json
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/bin/Debug/net10.0/Zadacha2_Bileti.runtimeconfig.json
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/bin/Debug/net10.0/Zadacha2_Bileti.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/bin/Debug/net10.0/Zadacha2_Bileti.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/Zadacha2_Bileti.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/Zadacha2_Bileti.AssemblyInfoInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/Zadacha2_Bileti.AssemblyInfo.cs
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/Zadacha2_Bileti.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/Zadacha2_Bileti.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/refint/Zadacha2_Bileti.dll
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/Zadacha2_Bileti.pdb
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/Zadacha2_Bileti.genruntimeconfig.cache
+/Users/toni/Downloads/Nasledyavane/Zadacha2_Bileti/obj/Debug/net10.0/ref/Zadacha2_Bileti.dll
