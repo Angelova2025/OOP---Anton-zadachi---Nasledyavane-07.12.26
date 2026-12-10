@@ -1,0 +1,14 @@
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/bin/Debug/net10.0/Task04_Tickets
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/bin/Debug/net10.0/Task04_Tickets.deps.json
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/bin/Debug/net10.0/Task04_Tickets.runtimeconfig.json
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/bin/Debug/net10.0/Task04_Tickets.dll
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/bin/Debug/net10.0/Task04_Tickets.pdb
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/Task04_Tickets.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/Task04_Tickets.AssemblyInfoInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/Task04_Tickets.AssemblyInfo.cs
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/Task04_Tickets.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/Task04_Tickets.dll
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/refint/Task04_Tickets.dll
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/Task04_Tickets.pdb
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/Task04_Tickets.genruntimeconfig.cache
+/Users/toni/Downloads/InterfaceTasks/Task04_Tickets/obj/Debug/net10.0/ref/Task04_Tickets.dll

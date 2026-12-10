@@ -1,0 +1,14 @@
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/bin/Debug/net10.0/Task02_Delivery
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/bin/Debug/net10.0/Task02_Delivery.deps.json
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/bin/Debug/net10.0/Task02_Delivery.runtimeconfig.json
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/bin/Debug/net10.0/Task02_Delivery.dll
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/bin/Debug/net10.0/Task02_Delivery.pdb
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/Task02_Delivery.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/Task02_Delivery.AssemblyInfoInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/Task02_Delivery.AssemblyInfo.cs
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/Task02_Delivery.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/Task02_Delivery.dll
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/refint/Task02_Delivery.dll
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/Task02_Delivery.pdb
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/Task02_Delivery.genruntimeconfig.cache
+/Users/toni/Downloads/InterfaceTasks/Task02_Delivery/obj/Debug/net10.0/ref/Task02_Delivery.dll

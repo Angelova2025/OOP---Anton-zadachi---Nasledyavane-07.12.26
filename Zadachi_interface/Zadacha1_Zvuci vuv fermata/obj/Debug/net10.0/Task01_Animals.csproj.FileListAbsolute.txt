@@ -1,0 +1,14 @@
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/bin/Debug/net10.0/Task01_Animals
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/bin/Debug/net10.0/Task01_Animals.deps.json
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/bin/Debug/net10.0/Task01_Animals.runtimeconfig.json
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/bin/Debug/net10.0/Task01_Animals.dll
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/bin/Debug/net10.0/Task01_Animals.pdb
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/Task01_Animals.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/Task01_Animals.AssemblyInfoInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/Task01_Animals.AssemblyInfo.cs
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/Task01_Animals.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/Task01_Animals.dll
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/refint/Task01_Animals.dll
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/Task01_Animals.pdb
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/Task01_Animals.genruntimeconfig.cache
+/Users/toni/Downloads/InterfaceTasks/Task01_Animals/obj/Debug/net10.0/ref/Task01_Animals.dll

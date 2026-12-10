@@ -1,0 +1,14 @@
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/bin/Debug/net10.0/Task03_Rewards
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/bin/Debug/net10.0/Task03_Rewards.deps.json
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/bin/Debug/net10.0/Task03_Rewards.runtimeconfig.json
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/bin/Debug/net10.0/Task03_Rewards.dll
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/bin/Debug/net10.0/Task03_Rewards.pdb
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/Task03_Rewards.GeneratedMSBuildEditorConfig.editorconfig
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/Task03_Rewards.AssemblyInfoInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/Task03_Rewards.AssemblyInfo.cs
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/Task03_Rewards.csproj.CoreCompileInputs.cache
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/Task03_Rewards.dll
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/refint/Task03_Rewards.dll
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/Task03_Rewards.pdb
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/Task03_Rewards.genruntimeconfig.cache
+/Users/toni/Downloads/InterfaceTasks/Task03_Rewards/obj/Debug/net10.0/ref/Task03_Rewards.dll
